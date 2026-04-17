@@ -1,13 +1,11 @@
-📄 Extractive Text Summarizer (NLP Project)
-📖 Description
+**📄 Extractive Text Summarizer (NLP Project)**
 
+**📖 Description**
 This project is an Extractive Text Summarization Web Application built using Natural Language Processing (NLP) techniques. It identifies and extracts the most important sentences from a given text to generate a concise summary.
-
 The system uses multiple ranking strategies such as Weighted Scoring and TextRank algorithm to produce accurate and meaningful summaries.
-
 A user-friendly web interface is developed using Streamlit for real-time interaction.
 
-🚀 Features
+**🚀 Features**
 📌 Extractive text summarization
 ⚡ Real-time summarization using Streamlit
 🧠 Multiple ranking algorithms:
@@ -19,23 +17,21 @@ TextRank (graph-based ranking)
 📚 Sample text inputs included
 🛠️ Tech Stack
 
-Programming Language
-
+**Programming Language**
 Python
 
-Libraries & Tools
-
+**Libraries & Tools**
 Streamlit
 NumPy
 NLTK / Text Processing Libraries
 Scikit-learn (for TF-IDF)
 
-Concepts Used
-
+**Concepts Used**
 Natural Language Processing (NLP)
 Extractive Summarization
 Graph-based Ranking (TextRank)
-📂 Project Structure
+
+**📂 Project Structure**
 project/
 │
 ├── app.py                  # Main Streamlit application
@@ -46,7 +42,8 @@ project/
 ├── evaluator.py            # Summary evaluation
 ├── sample_texts.py         # Sample inputs
 ├── requirements.txt        # Dependencies
-⚙️ Installation & Setup
+
+**⚙️ Installation & Setup**
 1️⃣ Clone the repository
 git clone https://github.com/your-username/text-summarizer.git
 cd text-summarizer
@@ -54,19 +51,20 @@ cd text-summarizer
 pip install -r requirements.txt
 3️⃣ Run the application
 streamlit run app.py
-💻 Usage
+
+**💻 Usage**
 Open the app in your browser
 Enter or select a sample text
 Choose:
 Ranking algorithm (Weighted / TextRank)
 Summary ratio
 Click Summarize
+
 View the generated summary instantly
 📊 Algorithms Used
 🔹 Weighted Method
 
 Combines multiple features:
-
 TF-IDF scores
 Word frequency
 Sentence position
@@ -75,32 +73,29 @@ Title similarity
 Graph-based algorithm
 Sentences are nodes
 Importance calculated using ranking (similar to PageRank)
-📈 Future Enhancements
+
+**📈 Future Enhancements**
 Abstractive summarization (using deep learning)
 Multi-language support
 PDF/DOC file input
 API integration
 Improved evaluation metrics
-🧪 Testing
 
+**🧪 Testing**
 To ensure the project works properly:
-
 pip install -r requirements.txt
 streamlit run app.py
-🤝 Contributing
 
+**🤝 Contributing**
 Contributions are welcome!
 Feel free to fork the repository and submit pull requests.
 
-📜 License
-
+**📜 License**
 This project is licensed under the MIT License.
 
-👩‍💻 Author
-
-Your Name
-
+**👩‍💻 Author**
+Varshitha Chitteti
 GitHub: https://github.com/VarshithaChitteti
-⭐ Acknowledgment
 
+**⭐ Acknowledgment**
 This project is developed as part of an academic/learning initiative in Natural Language Processing.
