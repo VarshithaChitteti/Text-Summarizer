@@ -32,16 +32,17 @@ Extractive Summarization
 Graph-based Ranking (TextRank)
 
 **📂 Project Structure**
-project/
-│
-├── app.py                  # Main Streamlit application
-├── summarizer.py           # Core summarization logic
-├── preprocessor.py         # Text cleaning & preprocessing
-├── feature_extractor.py    # Feature extraction (TF-IDF, etc.)
-├── sentence_ranker.py      # Ranking algorithms
-├── evaluator.py            # Summary evaluation
-├── sample_texts.py         # Sample inputs
-├── requirements.txt        # Dependencies
+Text Summarizer/
+data/
+  sample_texts.py         # Sample inputs
+src/
+  summarizer.py           # Core summarization logic
+  preprocessor.py         # Text cleaning & preprocessing
+  feature_extractor.py    # Feature extraction (TF-IDF, etc.)
+  sentence_ranker.py      # Ranking algorithms
+  evaluator.py            # Summary evaluation
+app.py                  # Main Streamlit application
+requirements.txt        # Dependencies
 
 **⚙️ Installation & Setup**
 1️⃣ Clone the repository
